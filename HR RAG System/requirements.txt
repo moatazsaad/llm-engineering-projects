@@ -1,0 +1,13 @@
+pandas
+python-dotenv
+fastapi
+gradio
+langchain
+langchain-classic
+langchain-chroma
+langchain-community
+langchain-openai
+langchain-text-splitters
+chromadb
+openai
+uvicorn   

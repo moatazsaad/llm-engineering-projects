@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+
+# HR RAG System: generated at runtime
+HR RAG System/hr_data/
+HR RAG System/vector_db_hr/
+.gradio/
+.env
+__pycache__/
